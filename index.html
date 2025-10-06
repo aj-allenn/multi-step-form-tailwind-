@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-blue-100">
+    <div class="w-200 h-130 bg-white m-auto mt-20 rounded-lg p-3  max-sm:rounded-none max-sm:mt-0 max-sm:bg-blue-100 max-sm:w-[100%] max-sm:h-150 max-sm:p-0"><!--main-->
+       <div class="w-[96%] h-[96%] m-auto flex justify-between pt-[20px] max-sm:flex-col max-sm:m-0 max-sm:w-[100%] max-sm:pt-[0] max-sm:h-[100%]"><!--main1-->
+         <div class="w-[30%] h-[100%] bg-[url('./images/bg-sidebar-desktop.svg')] bg-no-repeat bg-cover rounded-lg max-sm:w-[100%] max-sm:bg-[url('./images/bg-sidebar-mobile.svg')] max-sm:flex max-sm:justify-center max-sm:items-center max-sm:pt[0%] max-sm:rounded-none"><!--section1-->
+
+
+            <div class="flex flex-col items-center gap-5 mt-3 max-sm:flex-row max-sm:w-[35%] justify-center max-sm:items-center max-sm:pt-[0] max-sm:gap-[20%]"><!--text-->
+
+                <div class="w-[90%] flex <!--bg-yellow-100--> gap-5"><!--text1-->
+                     <div class="w-8 h-8 rounded-full bg-cyan-100 flex justify-center items-center"><!--round1-->
+                        <h5>1</h5>
+                     </div>
+
+                      <div class="max-sm:hidden"><!--step-->
+                        <p class="text-gray-400">STEP 1</p>
+                        <h3 class="text-white font-bold">YOUR INFO</h3>
+                      </div>
+                 </div>
+
+                 <div class="w-[90%] flex gap-5"><!--text1-->
+                     <div class="w-8 h-8 rounded-full border border-white  flex justify-center items-center text-white"><!--round-->
+                           <h5>2</h5>
+                     </div>
+                     <div class="max-sm:hidden"><!--step-->
+                           <p class="text-gray-400">STEP 2</p>
+                           <h3 class="text-white font-bold">SELECT PLAN</h3>
+                     </div>
+                </div>
+
+                 <div class="w-[90%] flex <!--bg-yellow-100--> gap-5"><!--text1-->
+                      <div class="w-8 h-8 rounded-full border border-white  flex justify-center items-center text-white"><!--round-->
+                          <h5>3</h5>
+                       </div>
+                       <div class="max-sm:hidden">
+                         <p class="text-gray-400">STEP 3</p>
+                         <h3 class="text-white font-bold">ADD-ONS</h3>
+                       </div>
+                  </div>
+
+                 <div class="w-[90%] flex <!--bg-yellow-100--> gap-5"><!--text1-->
+                      <div class="w-8 h-8 rounded-full border border-white  flex justify-center items-center text-white"><!--round-->
+                        <h5>4</h5>
+                      </div>
+                       <div class="max-sm:hidden"><!--step-->
+                        <p class="text-gray-400">STEP 4</p>
+                        <h3 class="text-white font-bold">SUMMARY</h3>
+                       </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="w-[65%] h-[100%] max-sm:bg-white max-sm:w-[90%] max-sm:flex max-sm:justify-center max-sm:items-center max-sm:m-auto max-sm:relative max-sm:absolute"><!--section2-->
+          <div class="w-[100%] h-[100%] mt-3 flex flex-col justify-around"><!--info-->
+
+            <div class="heading"><!--heading-->
+              <h2 class="text-blue-900 text-[35px] font-bold">Personal info</h2>
+              <p class="text-gray-400">Please provide your name,email address,and phone number.</p>
+            </div>
+            <div class="details">
+
+              <label class="text-blue-800 font-bold" for="">Name</label> <br />
+              <input class="w-[100%] h-[45px] border-2 border-gray-400 rounded-lg p-4"
+                type="text"
+                name=""
+                id="name"
+                placeholder="e.g.Stephen King"
+              />
+              <br /><br />
+
+              <label class="text-blue-800 font-bold" for="">Email Address</label> <br />
+              <input  class="w-[100%] h-[45px] border-2 border-gray-400 rounded-lg p-4"
+                type="text"
+                name=""
+                id="name"
+                placeholder="e.g.stephenking@lorem.com"
+              />
+              <br /><br />
+
+              <label class="text-blue-800 font-bold">Phone Number</label> <br />
+              <input  class="w-[100%] h-[45px] border-2 border-gray-400 rounded-lg p-4"
+                type="number"
+                name=""
+                id="name"
+                placeholder="e.g.+1234567890"
+              />
+             </div> 
+             
+             <div class="flex justify-end max-sm:pt-[5%] max-sm:pb-[5%]">
+                <button class=" w-[100px] h-[40px] text-white bg-blue-900 p-2 rounded-lg">Next Step</button>
+             </div>
+
+          </div>
+             
+          
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
